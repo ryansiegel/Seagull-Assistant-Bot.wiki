@@ -14,7 +14,6 @@ REQUIRED ARGUMENTS: _timerid [string]_
 ## /round-notices start-extended
 REQUIRED ARGUMENTS: _hours [int], role [role], channel [channel]_     
 OPTIONAL ARGUMENTS: _silph [string]_     
-     
 EXAMPLE COMMAND: `/round-notices start-extended hours:48 role:@tournament-extended-rounds channel:#silph-tournament-dec9th silph:8ggg`     
      
 ### hours [int]
@@ -34,7 +33,6 @@ Example Link: https://silph.gg/t/**8ggg**/results. The `8ggg` is the code you wi
 ## /round-notices start-live
 REQUIRED ARGUMENTS: _minutes [int], role [role], channel [channel]_     
 OPTIONAL ARGUMENTS: _silph [string]_
-
 EXAMPLE COMMAND: `/round-notices start-live minutes:45 role:@tournament-live-rounds channel:#silph-tournament-dec9th silph:8ggg`     
      
 ### minutes [int]
