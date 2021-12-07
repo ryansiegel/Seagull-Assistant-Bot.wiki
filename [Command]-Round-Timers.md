@@ -13,7 +13,9 @@ REQUIRED ARGUMENTS: _timerid [string]_
 
 ## /round-notices start-extended
 REQUIRED ARGUMENTS: _hours [int], role [role], channel [channel]_     
-OPTIONAL ARGUMENTS: _silph [string]_
+OPTIONAL ARGUMENTS: _silph [string]_     
+     
+**EXAMPLE COMMAND:** `/round-notices hours:48 role:@tournament-extended-rounds channel:#silph-tournament-dec9th silph:8ggg`
 ### hours [int]
 The user will enter the number of hours the round will last.
 Example Time: `48`
