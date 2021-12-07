@@ -20,6 +20,9 @@ The user will enter the number of hours the round will last.
 The user will select the role that the bot will tag during the notices sent during the round.
 ### channel [channel]
 The user will select the channel that the bot will be posting the notices in during the round.
+### silph [string]
+The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
+Example Link: https://silph.gg/t/**8ggg**/results. The `8ggg` is the code you will be entering.
 
 
 ## /round-notices start-live
