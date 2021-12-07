@@ -9,8 +9,7 @@
 ### REQUIRED ARGUMENTS: _timerid [string]_
 
 ## /round-notices start-extended
-REQUIRED ARGUMENTS: _hours [int], role [role], channel [channel]_
-
+REQUIRED ARGUMENTS: _hours [int], role [role], channel [channel]_     
 OPTIONAL ARGUMENTS: _silph [string]_
 
 ## /round-notices start-live
