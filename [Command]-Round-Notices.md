@@ -33,8 +33,8 @@ Example Link: https://silph.gg/t/**8ggg**/results. The `8ggg` is the code you wi
 
 ## /round-notices start-live
 REQUIRED ARGUMENTS: _minutes [int], role [role], channel [channel]_     
-OPTIONAL ARGUMENTS: _silph [string]_
-EXAMPLE COMMAND: `/round-notices start-live minutes:45 role:@tournament-live-rounds channel:#silph-tournament-dec9th silph:8ggg`     
+OPTIONAL ARGUMENTS: _silph [string]_      
+EXAMPLE COMMAND: `/round-notices start-live minutes:45 role:@tournament-live-rounds channel:#silph-tournament-dec9th silph:8ggg`        
 WHAT IS THIS: _This command (specifically for rounds that are 1 hour or less in length) is to help tournament staff alert the tournament trainers during the round to communicate. The timer splits in 4 notices: when the round starts, 1/3rd the way through the round, 2/3rd's the way through the round, and at the end of the round. The important tags are the middle notices which explain to trainers that they should have been communicating already, be finished, or they should use the `/dispute` command to settle any issues with the tournament staff._     
      
 ### minutes [int]
