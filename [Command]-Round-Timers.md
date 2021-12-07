@@ -14,6 +14,12 @@ REQUIRED ARGUMENTS: _timerid [string]_
 ## /round-notices start-extended
 REQUIRED ARGUMENTS: _hours [int], role [role], channel [channel]_     
 OPTIONAL ARGUMENTS: _silph [string]_
+### hours [int]
+The user will enter the number of hours the round will last.
+### role [role]
+The user will select the role that the bot will tag during the notices sent during the round.
+### channel [channel]
+The user will select the channel that the bot will be posting the notices in during the round.
 
 
 ## /round-notices start-live
