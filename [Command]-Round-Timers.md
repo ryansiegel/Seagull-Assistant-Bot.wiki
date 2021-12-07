@@ -16,10 +16,13 @@ REQUIRED ARGUMENTS: _hours [int], role [role], channel [channel]_
 OPTIONAL ARGUMENTS: _silph [string]_
 ### hours [int]
 The user will enter the number of hours the round will last.
+Example Time: `48`
 ### role [role]
-The user will select the role that the bot will tag during the notices sent during the round.
+The user will select the role that the bot will tag during the notices sent during the round.     
+Example Role: `@tournament-extended-rounds`
 ### channel [channel]
-The user will select the channel that the bot will be posting the notices in during the round.
+The user will select the channel that the bot will be posting the notices in during the round.     
+Example Channel: `#silph-tournament-dec9th`
 ### silph [string]
 The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
 Example Link: https://silph.gg/t/**8ggg**/results. The `8ggg` is the code you will be entering.
