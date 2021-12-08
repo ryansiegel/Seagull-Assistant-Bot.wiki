@@ -45,7 +45,7 @@ EXAMPLE COMMAND: `/round-notices start-extended hours:48 role:@tournament-extend
 WHAT IS THIS: _This command (specifically for rounds that are 1 day or longer in length) is to help tournament staff alert the tournament trainers during the round to communicate. The timer splits in 4 notices: when the round starts, 1/3rd the way through the round, 2/3rd's the way through the round, and at the end of the round. The important tags are the middle notices which explain to trainers that they should have been communicating already, be finished, or they should use the `/dispute` command to settle any issues with the tournament staff._     
      
 ### hours
-The user will enter the number of hours the round will last.
+The user will enter the number of hours the round will last.    
 Example Time: `48`
 ### role
 The user will select the role that the bot will tag during the notices sent during the round.     
@@ -68,7 +68,7 @@ EXAMPLE COMMAND: `/round-notices start-live minutes:45 role:@tournament-live-rou
 WHAT IS THIS: _This command (specifically for rounds that are 1 hour or less in length) is to help tournament staff alert the tournament trainers during the round to communicate. The timer splits in 4 notices: when the round starts, 1/3rd the way through the round, 2/3rd's the way through the round, and at the end of the round. The important tags are the middle notices which explain to trainers that they should have been communicating already, be finished, or they should use the `/dispute` command to settle any issues with the tournament staff._     
      
 ### minutes
-The user will enter the number of minutes the round will last.
+The user will enter the number of minutes the round will last.    
 Example Time: `45`
 ### role
 The user will select the role that the bot will tag during the notices sent during the round.     
