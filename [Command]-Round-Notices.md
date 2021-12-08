@@ -28,7 +28,7 @@ The user will select the channel that the bot will be posting the notices in dur
 Example Channel: `#silph-tournament-dec9th`
 ### silph [string]
 The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
-Example Link: https://silph.gg/t/8ggg/results. The `8ggg` is the code you will be entering.
+Example Link: https://silph.gg/t/8ggg/results. The `8ggg` is the code you will be entering.      
 Example Code: `8ggg`
 
 
