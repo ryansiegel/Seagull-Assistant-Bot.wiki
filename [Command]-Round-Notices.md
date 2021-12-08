@@ -9,10 +9,12 @@ REQUIRED ARGUMENTS: _timerid [string], addtime [int]_
 
 ## /round-notices restart-timer
 REQUIRED ARGUMENTS: _timerid [string]_
+EXAMPLE COMMAND: `/round-notices restart-timer timerid:SN0GD`     
+WHAT IS THIS: _This command_     
 
 ### timerid [string]
 The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to start back up the timer during an outage.     
-Example Time: `SN0GD`
+Example ID: `SN0GD`     
 ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
      
 
