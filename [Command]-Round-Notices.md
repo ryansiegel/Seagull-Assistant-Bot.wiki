@@ -1,15 +1,31 @@
 # /round-notices
 
 ## end-timer
-REQUIRED ARGUMENTS: _timerid [string]_
+REQUIRED ARGUMENTS: _timerid_    
+EXAMPLE COMMAND: `/round-notices end-timer timerid:SN0GD`     
+WHAT IS THIS: _This command_     
+
+### timerid
+The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
+Example ID: `SN0GD`     
+Image of where the Round Notices ID is located:     
+![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
 
 
 ## extend-timer
-REQUIRED ARGUMENTS: _timerid [string], addtime [int]_
+REQUIRED ARGUMENTS: _timerid, addtime_    
+EXAMPLE COMMAND: `/round-notices extend-timer timerid:SN0GD addtime:4`     
+WHAT IS THIS: _This command_     
+
+### timerid
+The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to extend the time remaining for the round timer.     
+Example ID: `SN0GD`     
+Image of where the Round Notices ID is located:     
+![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
 
 
 ## restart-timer
-REQUIRED ARGUMENTS: _timerid_
+REQUIRED ARGUMENTS: _timerid_    
 EXAMPLE COMMAND: `/round-notices restart-timer timerid:SN0GD`     
 WHAT IS THIS: _This command_     
 
