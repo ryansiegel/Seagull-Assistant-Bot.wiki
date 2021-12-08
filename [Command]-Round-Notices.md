@@ -15,6 +15,7 @@ WHAT IS THIS: _This command_
 ### timerid [string]
 The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to start back up the timer during an outage.     
 Example ID: `SN0GD`     
+Image of where the Round Notices ID is located:     
 ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
      
 
@@ -36,7 +37,9 @@ Example Channel: `#silph-tournament-dec9th`
 ### silph [string]
 The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
 Example Link: https://silph.gg/t/8ggg/results. The `8ggg` is the code you will be entering.      
-Example Code: `8ggg`
+Example Code: `8ggg`     
+Image of what the silph argument does:     
+![](https://media.discordapp.net/attachments/888306004809355274/917955628629127218/unknown.png)
 
 
 ## /round-notices start-live
@@ -57,4 +60,6 @@ Example Channel: `#silph-tournament-dec9th`
 ### silph [string]
 The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
 Example Link: https://silph.gg/t/8ggg/results. The `8ggg` is the code you will be entering.     
-Example Code: `8ggg`
+Example Code: `8ggg`     
+Image of what the silph argument does:     
+![](https://media.discordapp.net/attachments/888306004809355274/917955628629127218/unknown.png)
