@@ -1,1 +1,2 @@
-1
+- *https://seagullsbot.com - direct link to add the bot to a users Discord server.*
+- *https://seagullsperch.com - direct link to the bot's Discord server meant to be used for testing and bot help for users.*
