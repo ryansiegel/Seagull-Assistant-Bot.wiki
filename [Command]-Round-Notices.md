@@ -1,13 +1,14 @@
+# /round-notices
 
-## /round-notices end-timer
+## end-timer
 REQUIRED ARGUMENTS: _timerid [string]_
 
 
-## /round-notices extend-timer
+## extend-timer
 REQUIRED ARGUMENTS: _timerid [string], addtime [int]_
 
 
-## /round-notices restart-timer
+## restart-timer
 REQUIRED ARGUMENTS: _timerid_
 EXAMPLE COMMAND: `/round-notices restart-timer timerid:SN0GD`     
 WHAT IS THIS: _This command_     
@@ -19,7 +20,7 @@ Image of where the Round Notices ID is located:
 ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
      
 
-## /round-notices start-extended
+## start-extended
 REQUIRED ARGUMENTS: _hours, role, channel_     
 OPTIONAL ARGUMENTS: _silph_     
 EXAMPLE COMMAND: `/round-notices start-extended hours:48 role:@tournament-extended-rounds channel:#silph-tournament-dec9th silph:8ggg`     
@@ -42,7 +43,7 @@ Image of what the silph argument does:
 ![](https://media.discordapp.net/attachments/888306004809355274/917955628629127218/unknown.png)
 
 
-## /round-notices start-live
+## start-live
 REQUIRED ARGUMENTS: _minutes, role, channel  
 OPTIONAL ARGUMENTS: _silph_      
 EXAMPLE COMMAND: `/round-notices start-live minutes:45 role:@tournament-live-rounds channel:#silph-tournament-dec9th silph:8ggg`        
