@@ -1,33 +1,31 @@
 # /round-notices
 
 ## end-timer
-### About Command
+**REQUIRED ARGUMENTS:** `timerid`    
 **EXAMPLE COMMAND:** `/round-notices end-timer timerid:SN0GD`    
-This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer.       
+_This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer._    
+    
 
-### Command Arguments
-**REQUIRED ARGUMENTS:** `timerid`     
-
-**timerid** - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
-Example ID - `SN0GD`     
-Image of where the Round Notices ID is located:    
-![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
-
-***
+### timerid
+The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
+> Example ID - `SN0GD`     
+> Image of where the Round Notices ID is located:    
+> ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
 
 ## extend-timer    
-REQUIRED ARGUMENTS: `timerid`, `addtime`    
-EXAMPLE COMMAND: `/round-notices extend-timer timerid:SN0GD addtime:2`     
-WHAT IS THIS: _This command is for a tournament staff to extend a round notice timer if the round needs to be extended by a few hours. A notice message will be sent out to the tournament trainers when this happens alerting them that an extension is in place. At the end of this new time, the normal end of round message will appear._     
+**REQUIRED ARGUMENTS:** `timerid`, `addtime`    
+**EXAMPLE COMMAND:** `/round-notices extend-timer timerid:SN0GD addtime:2`     
+_This command is for a tournament staff to extend a round notice timer if the round needs to be extended by a few hours. A notice message will be sent out to the tournament trainers when this happens alerting them that an extension is in place. At the end of this new time, the normal end of round message will appear._     
 
-**timerid**     
+### timerid     
 The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to extend the time remaining for the round timer.     
-Example ID: `SN0GD`     
-Image of where the Round Notices ID is located:     
-![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
+> Example ID: `SN0GD`     
+> Image of where the Round Notices ID is located:     
+> ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
+
 ### addtime
 The user will enter the number of hours they need to extend the round timer by.     
-Example Time: `2`
+> Example Time: `2`
 
 ***
 
