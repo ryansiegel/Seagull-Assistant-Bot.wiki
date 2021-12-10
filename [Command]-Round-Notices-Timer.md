@@ -23,7 +23,7 @@ Example ID: `SN0GD`
 Image of where the Round Notices ID is located:     
 ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
 ### addtime
-The user will enter the number of hours they need to extend the round timer by.
+The user will enter the number of hours they need to extend the round timer by.     
 Example Time: `2`
 
 ## restart-timer
