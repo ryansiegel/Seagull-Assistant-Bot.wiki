@@ -4,13 +4,14 @@
 **REQUIRED ARGUMENTS:** `timerid`    
 **EXAMPLE COMMAND:** `/round-notices end-timer timerid:SN0GD`    
 _This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer._    
-    
 
 ### timerid
 The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
 > Example ID - `SN0GD`     
 > Image of where the Round Notices ID is located:    
 > ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
+
+
 
 ## extend-timer    
 **REQUIRED ARGUMENTS:** `timerid`, `addtime`    
@@ -27,19 +28,20 @@ The user will enter the Round Notices ID located at the bottom of the round noti
 The user will enter the number of hours they need to extend the round timer by.     
 > Example Time: `2`
 
-***
+
 
 ## restart-timer
-REQUIRED ARGUMENTS: `timerid`    
-EXAMPLE COMMAND: `/round-notices restart-timer timerid:SN0GD`     
-WHAT IS THIS: _This command is mainly for Seagull. This will restart a round notice timer if a bot outage / restart occurs and will start the timer at its correct time._     
+**REQUIRED ARGUMENTS:** `timerid`    
+**EXAMPLE COMMAND:** `/round-notices restart-timer timerid:SN0GD`     
+_This command is mainly for Seagull. This will restart a round notice timer if a bot outage / restart occurs and will start the timer at its correct time._     
 
-**timerid**     
+### timerid     
 The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to start back up the timer during an outage.     
-Example ID: `SN0GD`     
-Image of where the Round Notices ID is located:     
-![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
+> Example ID: `SN0GD`     
+> Image of where the Round Notices ID is located:     
+> ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
      
+
 
 ## start-extended
 REQUIRED ARGUMENTS: `hours`, `role`, `channel`     
@@ -64,6 +66,7 @@ Example Link: https://silph.gg/t/8ggg/results. The `8ggg` is the code you will b
 Example Code: `8ggg`     
 Image of what the silph argument does:     
 ![](https://media.discordapp.net/attachments/888306004809355274/917955628629127218/unknown.png)
+
 
 
 ## start-live
