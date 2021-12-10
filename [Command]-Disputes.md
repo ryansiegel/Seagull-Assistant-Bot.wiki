@@ -1,7 +1,7 @@
 # /dispute
+### opponent
 
 # /close-dispute
-### opponent
 
 # /tournament-items
 ## staff-dispute
