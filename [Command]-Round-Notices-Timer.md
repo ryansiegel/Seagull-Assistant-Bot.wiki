@@ -11,7 +11,7 @@ This command will end a round notice timer early. Upon running this command a en
 **timerid**     
 The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
 **Example ID:** `SN0GD`     
-**Image of where the Round Notices ID is located: **    
+**Image of where the Round Notices ID is located:**    
 ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
 
 
