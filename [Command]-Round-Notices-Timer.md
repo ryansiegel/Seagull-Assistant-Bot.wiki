@@ -60,7 +60,7 @@ Example Code: `8ggg`
 Image of what the silph argument does:     
 ![](https://media.discordapp.net/attachments/888306004809355274/917955628629127218/unknown.png)
 ### COMMAND IN ACTION
-![](https://media.discordapp.net/attachments/888306004809355274/918767000967323658/unknown.png?width=355&height=555)
+![](https://media.discordapp.net/attachments/888306004809355274/918768298076831784/unknown.png?width=424&height=602)
 
 
 ## start-live
