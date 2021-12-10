@@ -2,7 +2,7 @@
 
 ## end-timer
 ### About Command
-**EXAMPLE COMMAND:** `/round-notices end-timer timerid:SN0GD` 
+**EXAMPLE COMMAND:** `/round-notices end-timer timerid:SN0GD`    
 This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer.       
 
 ### Command Arguments
