@@ -1,9 +1,11 @@
 # /round-notices
 
 ## end-timer
+### About Command
+This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer.     
+EXAMPLE COMMAND: `/round-notices end-timer timerid:SN0GD`   
+### Command Arguments
 REQUIRED ARGUMENTS: `timerid`     
-EXAMPLE COMMAND: `/round-notices end-timer timerid:SN0GD`     
-WHAT IS THIS: _This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer._     
 
 **timerid**     
 The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
