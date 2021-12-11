@@ -1,3 +1,7 @@
+Table of Contents
+
+----------
+
 # /close-dispute
 _This command is used when an admin of the server or a tournament staff member wants to close out a finished `/dispute` channel._     
 
