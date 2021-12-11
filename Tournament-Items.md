@@ -6,9 +6,9 @@ _This command is used by a tournament staff member to announce a check in code f
 /tournament-items announce-checkin code:7941 role:@battlers channel:#tournament-dec9th silph:8ggg
 ``` 
 ### Required Arguments
-* `code` - WIP.
-* `role` - WIP.
-* `channel` - WIP.
+* `code` - The user will enter the 4 number check in code found on the tournament results page only viewable to TO's.
+* `role` - The user will select the role that the bot will tag to announce the check in code.
+* `channel` - The user will select the channel that the bot will be posting the check in announcement in.
 ### Optional Arguments
 * `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.
 ### Command in Action
