@@ -1,5 +1,7 @@
 # /tournament-items
 ## announce-checkin
+### Command in Action
+![](https://media.discordapp.net/attachments/888306004809355274/919052454484656158/unknown.png)
 ## staff-dispute
 _This command is used by a tournament staff member on behalf of a trainer in a tournament that has a dispute in regards to a battle in a match. The tournament staff member will submit the command and add both players in the match in arguments `trainer1` & `trainer2`. After doing this it will open up a private channel with the two trainers and the tournament staff to discuss the outcome of the dispute. Once finished an admin of the server or a tournament staff member will need to do the `/close-dispute` command to close out the channel._     
 ### Example Command
