@@ -25,48 +25,50 @@ _This command is used when a trainer in a tournament has a dispute in regards to
 # /round-notices
 ## end-timer _[NOT LIVE]_
 _This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer._  
-#### Example Command:
+**Example Command:**
 ```  
 /round-notices end-timer timerid:5N0GD
 ```
-#### Required Arguments:
+**Required Arguments:**     
 * `timerid` - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
 
 
 ## extend-timer _[NOT LIVE]_
 _This command is for a tournament staff to extend a round notice timer if the round needs to be extended by a few hours. A notice message will be sent out to the tournament trainers when this happens alerting them that an extension is in place. At the end of this new time, the normal end of round message will appear._ 
-#### Example Command:
+**Example Command:**
 ```      
 /round-notices extend-timer timerid:5N0GD addtime:2
 ```
-#### Required Arguments:
+**Required Arguments:**     
 * `timerid` - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to extend the time remaining for the round timer.   
 * `addtime` - The user will enter the number of hours they need to extend the round timer by.  
 
 
 ## restart-timer _[NOT LIVE]_
 _This command is mainly for Seagull. This will restart a round notice timer if a bot outage / restart occurs and will start the timer at its correct time._     
-#### Example Command:
+**Example Command:**
 ```
 /round-notices restart-timer timerid:5N0GD
 ```   
-#### Required Arguments:
+**Required Arguments:**     
 * `timerid` - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to start back up the timer during an outage.
      
 
 ## start-extended
 _This command (specifically for rounds that are 1 day or longer in length) is to help tournament staff alert the tournament trainers during the round to communicate. The timer splits in 4 notices: when the round starts, 1/3rd the way through the round, 2/3rd's the way through the round, and at the end of the round. The important tags are the middle notices which explain to trainers that they should have been communicating already, be finished, or they should use the `/dispute` command to settle any issues with the tournament staff. This command also has the optional argument `silph` which will pull the remaining matches in the tournament and list them on the notice embeds posted in the tournament channel._     
-#### Example Command:
+**Example Command:**
 ```
 /round-notices start-extended hours:48 role:@extended-rounds channel:#tournament-dec9th silph:8ggg    
 ```    
-#### Required Arguments:
+**Required Arguments:**     
 * `hours` - The user will enter the number of hours the round will last.    
 * `role` - The user will select the role that the bot will tag during the notices sent during the round.     
-* `channel` - The user will select the channel that the bot will be posting the notices in during the round.     
-#### Optional Arguments:
-* `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
-#### Command in Action:
+* `channel` - The user will select the channel that the bot will be posting the notices in during the round.  
+   
+**Optional Arguments:**     
+* `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.   
+  
+**Command in Action:**
 ![](https://media.discordapp.net/attachments/888306004809355274/918768298076831784/unknown.png?width=424&height=602)
 
 
