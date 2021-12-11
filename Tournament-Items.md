@@ -1,5 +1,11 @@
 # /tournament-items
 ## announce-checkin
+### Required Arguments
+* `code` - WIP.
+* `role` - WIP.
+* `channel` - WIP.
+### Optional Arguments
+* `silph` - WIP.
 ### Command in Action
 ![](https://media.discordapp.net/attachments/888306004809355274/919052454484656158/unknown.png)
 ## staff-dispute
