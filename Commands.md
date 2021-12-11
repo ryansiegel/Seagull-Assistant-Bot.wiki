@@ -73,7 +73,7 @@ _This command (specifically for rounds that are 1 day or longer in length) is to
 **Optional Arguments:**     
 * `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.   
   
-**Command in Action:**
+**Command in Action:**     
 ![](https://media.discordapp.net/attachments/888306004809355274/918768298076831784/unknown.png?width=424&height=602)
 
 
