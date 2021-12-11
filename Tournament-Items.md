@@ -1,5 +1,6 @@
 # /tournament-items
 ## announce-checkin
+_This command is used by a tournament staff member to announce a check in code for a tournament._     
 ### Example Command
 ```
 /tournament-items announce-checkin code:7941 role:@battlers channel:#tournament-dec9th silph:8ggg
