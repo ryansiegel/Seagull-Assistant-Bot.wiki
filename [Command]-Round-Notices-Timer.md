@@ -52,11 +52,11 @@ _This command (specifically for rounds that are 1 day or longer in length) is to
 ```    
 
 ### Required Arguments
-* `hours:` - The user will enter the number of hours the round will last.    
-* `role:` - The user will select the role that the bot will tag during the notices sent during the round.     
-* `channel:` - The user will select the channel that the bot will be posting the notices in during the round.     
+* `hours` - The user will enter the number of hours the round will last.    
+* `role` - The user will select the role that the bot will tag during the notices sent during the round.     
+* `channel` - The user will select the channel that the bot will be posting the notices in during the round.     
 ### Optional Arguments
-* `silph:` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
+* `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
       
       
         
@@ -69,8 +69,8 @@ _This command (specifically for rounds that are 1 hour or less in length) is to 
 ```    
 
 ### Required Arguments
-* `minutes:` - The user will enter the number of minutes the round will last.    
-* `role:` - The user will select the role that the bot will tag during the notices sent during the round.     
-* `channel:` - The user will select the channel that the bot will be posting the notices in during the round.     
+* `minutes` - The user will enter the number of minutes the round will last.    
+* `role` - The user will select the role that the bot will tag during the notices sent during the round.     
+* `channel` - The user will select the channel that the bot will be posting the notices in during the round.     
 ### Optional Arguments
-* `silph:` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
+* `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
