@@ -1,7 +1,7 @@
 # /close-dispute
 _This command is used when an admin of the server or a tournament staff member wants to close out a finished `/dispute` channel._     
 
-### Example Command
+#### Example Command
 ```
 /close-dispute
 ```   
@@ -10,13 +10,13 @@ _This command is used when an admin of the server or a tournament staff member w
 
 # /dispute
 _This command is used when a trainer in a tournament has a dispute in regards to a battle in a match. The trainer will submit the command and add their opponent in the `opponent` argument. After doing this it will open up a private channel with the two trainers and the tournament staff to discuss the outcome of the dispute. Once finished an admin of the server or a tournament staff member will need to do the `/close-dispute` command to close out the channel._     
-### Example Command
+#### Example Command
 ```
 /dispute opponent:melgood711
 ```    
-### Required Arguments
+#### Required Arguments
 * `opponent` - The user will input the user who is their opponent in the battle they are disputing.       
-### Command in Action
+#### Command in Action
 ![](https://media.discordapp.net/attachments/888306004809355274/919007763793846302/unknown.png?width=697&height=603)
 
 
@@ -24,21 +24,21 @@ _This command is used when a trainer in a tournament has a dispute in regards to
 # /round-notices
 ## end-timer _[NOT LIVE]_
 _This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer._  
-### Example Command
+#### Example Command
 ```  
 /round-notices end-timer timerid:5N0GD
 ```
-### Required Arguments
+#### Required Arguments
 * `timerid` - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
 
 
 ## extend-timer _[NOT LIVE]_
 _This command is for a tournament staff to extend a round notice timer if the round needs to be extended by a few hours. A notice message will be sent out to the tournament trainers when this happens alerting them that an extension is in place. At the end of this new time, the normal end of round message will appear._ 
-### Example Command
+#### Example Command
 ```      
 /round-notices extend-timer timerid:5N0GD addtime:2
 ```
-### Required Arguments
+#### Required Arguments
 * `timerid` - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to extend the time remaining for the round timer.   
 * `addtime` - The user will enter the number of hours they need to extend the round timer by.  
 
