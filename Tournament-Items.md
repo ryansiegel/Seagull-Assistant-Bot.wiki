@@ -1,5 +1,9 @@
 # /tournament-items
 ## announce-checkin
+### Example Command
+```
+/tournament-items announce-checkin code:7941 role:@battlers channel:#tournament-dec9th silph:8ggg
+``` 
 ### Required Arguments
 * `code` - WIP.
 * `role` - WIP.
