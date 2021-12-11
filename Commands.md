@@ -21,7 +21,18 @@ _This command is used when a trainer in a tournament has a dispute in regards to
 **Command in Action:**     
 ![](https://media.discordapp.net/attachments/888306004809355274/919007763793846302/unknown.png?width=697&height=603)
 
+# /facts
+_This command will generate a random fact regarding the selected subject. This is mainly used by Seagull to verify the bot is responding to slash commands sent to the bots server and also replying back from the command sent._
 
+**Example Command:**     
+```
+/facts facts:seagull
+``` 
+**Required Arguments:**     
+* `facts` - The user will select the category they want a fact generated from.      
+
+**Command in Action:**     
+![](https://media.discordapp.net/attachments/888306004809355274/919309122451669042/unknown.png)
 
 # /round-notices
 ## end-timer _[NOT LIVE]_
