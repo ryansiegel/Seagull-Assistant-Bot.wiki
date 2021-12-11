@@ -28,3 +28,5 @@ _This command is used by a tournament staff member on behalf of a trainer in a t
 ### Required Arguments
 * `trainer1` - The tournament staff member will input one of the trainers in the battle that is part of the dispute in this field.
 * `trainer2` - The tournament staff member will input the other trainer in the battle that is part of the dispute in this field.
+### Command in Action
+![](https://media.discordapp.net/attachments/888306004809355274/919048617350807612/unknown.png?width=681&height=603)
