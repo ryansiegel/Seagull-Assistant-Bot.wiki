@@ -34,6 +34,10 @@ _This command will generate a random fact regarding the selected subject. This i
 **Command in Action:**     
 ![](https://media.discordapp.net/attachments/888306004809355274/919309122451669042/unknown.png)
 
+# /pvpoke
+## rank-list
+## rank-search
+
 # /round-notices
 ## end-timer _[NOT LIVE]_
 _This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer._  
