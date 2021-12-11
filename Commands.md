@@ -16,6 +16,7 @@ _This command is used when a trainer in a tournament has a dispute in regards to
 ```    
 **Required Arguments:**     
 * `opponent` - The user will input the user who is their opponent in the battle they are disputing.       
+
 **Command in Action:**     
 ![](https://media.discordapp.net/attachments/888306004809355274/919007763793846302/unknown.png?width=697&height=603)
 
