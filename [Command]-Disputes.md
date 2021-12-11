@@ -11,6 +11,12 @@ _This command is used when a trainer in a tournament has a dispute in regards to
 ![](https://media.discordapp.net/attachments/888306004809355274/919007763793846302/unknown.png?width=697&height=603)
 
 # /close-dispute
+_This command is used when an admin of the server or a tournament staff member wants to close out a finished `/dispute` channel._     
+
+### Example Command
+```
+/close-dispute
+```   
 
 # /tournament-items
 ## staff-dispute
