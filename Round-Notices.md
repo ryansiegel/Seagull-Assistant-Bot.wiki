@@ -1,6 +1,6 @@
 # /round-notices
 
-## end-timer
+## end-timer [COMMAND NOT LIVE]
 _This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer._  
 
 ### Example Command
@@ -11,7 +11,7 @@ _This command will end a round notice timer early. Upon running this command a e
 * `timerid` - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
 
 
-## extend-timer  
+## extend-timer [COMMAND NOT LIVE]
 _This command is for a tournament staff to extend a round notice timer if the round needs to be extended by a few hours. A notice message will be sent out to the tournament trainers when this happens alerting them that an extension is in place. At the end of this new time, the normal end of round message will appear._ 
 
 ### Example Command
@@ -23,7 +23,7 @@ _This command is for a tournament staff to extend a round notice timer if the ro
 * `addtime` - The user will enter the number of hours they need to extend the round timer by.  
 
 
-## restart-timer 
+## restart-timer [COMMAND NOT LIVE]
 _This command is mainly for Seagull. This will restart a round notice timer if a bot outage / restart occurs and will start the timer at its correct time._     
 
 ### Example Command
