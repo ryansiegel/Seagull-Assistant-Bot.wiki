@@ -51,16 +51,12 @@ _This command (specifically for rounds that are 1 day or longer in length) is to
 /round-notices start-extended hours:48 role:@extended-rounds channel:#tournament-dec9th silph:8ggg    
 ```    
 
-### REQUIRED ARGUMENTS
+### Required Arguments
 * `hours:` - The user will enter the number of hours the round will last.    
-> Example - `48`
 * `role:` - The user will select the role that the bot will tag during the notices sent during the round.     
-> Example - `@extended-rounds`
 * `channel:` - The user will select the channel that the bot will be posting the notices in during the round.     
-> Example - `#tournament-dec9th`
-### OPTIONAL ARGUMENTS
+### Optional Arguments
 * `silph:` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
-> Example - `8ggg`  
       
       
         
@@ -72,10 +68,9 @@ _This command (specifically for rounds that are 1 hour or less in length) is to 
 /round-notices start-live minutes:45 role:@live-rounds channel:#tournament-dec9th silph:8ggg    
 ```    
 
-### REQUIRED ARGUMENTS
+### Required Arguments
 * `minutes:` - The user will enter the number of minutes the round will last.    
 * `role:` - The user will select the role that the bot will tag during the notices sent during the round.     
 * `channel:` - The user will select the channel that the bot will be posting the notices in during the round.     
-
-### OPTIONAL ARGUMENTS
+### Optional Arguments
 * `silph:` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
