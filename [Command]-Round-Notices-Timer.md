@@ -52,15 +52,15 @@ _This command (specifically for rounds that are 1 day or longer in length) is to
 ```    
 
 ### REQUIRED ARGUMENTS
-* `hours` - The user will enter the number of hours the round will last.    
-> Example: `hours:48`
-* `role` - The user will select the role that the bot will tag during the notices sent during the round.     
-> Example: `role:@extended-rounds`
-* `channel` - The user will select the channel that the bot will be posting the notices in during the round.     
-> Example: `channel:#tournament-dec9th`
+* `hours:` - The user will enter the number of hours the round will last.    
+> Example | `48`
+* `role:` - The user will select the role that the bot will tag during the notices sent during the round.     
+> Example | `@extended-rounds`
+* `channel:` - The user will select the channel that the bot will be posting the notices in during the round.     
+> Example | `#tournament-dec9th`
 ### OPTIONAL ARGUMENTS
-* `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
-> Example: `silph:8ggg`  
+* `silph:` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
+> Example | `8ggg`  
       
       
         
@@ -73,14 +73,13 @@ _This command (specifically for rounds that are 1 hour or less in length) is to 
 ```    
 
 ### REQUIRED ARGUMENTS
-* `minutes` - The user will enter the number of minutes the round will last.    
-> Example: `minutes:45`
-* `role` - The user will select the role that the bot will tag during the notices sent during the round.     
-> Example: `role:@live-rounds`
-
-* `channel` - The user will select the channel that the bot will be posting the notices in during the round.     
-> Example: `channel:#tournament-dec9th`
+* `minutes:` - The user will enter the number of minutes the round will last.    
+> Example | `45`
+* `role:` - The user will select the role that the bot will tag during the notices sent during the round.     
+> Example | `@live-rounds`
+* `channel:` - The user will select the channel that the bot will be posting the notices in during the round.     
+> Example | `#tournament-dec9th`
 
 ### OPTIONAL ARGUMENTS
-* `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
-> Example: `silph:8ggg`  
+* `silph:` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
+> Example | `silph:8ggg`  
