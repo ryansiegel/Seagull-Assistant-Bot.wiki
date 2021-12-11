@@ -30,27 +30,24 @@ The user will enter the number of hours they need to extend the round timer by.
 
 
 
-## restart-timer
-**REQUIRED ARGUMENTS:** `timerid`    
-**EXAMPLE COMMAND:** `/round-notices restart-timer timerid:5N0GD`     
+## restart-timer 
 _This command is mainly for Seagull. This will restart a round notice timer if a bot outage / restart occurs and will start the timer at its correct time._     
 
-### timerid     
-The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to start back up the timer during an outage.     
-> Example ID: `5N0GD`     
-> Image of where the Round Notices ID is located:     
-> ![](https://media.discordapp.net/attachments/888306004809355274/917954729974329434/unknown.png)
+### Example Command
+```
+/round-notices restart-timer timerid:5N0GD
+```   
+### Required Arguments
+* `timerid` - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to start back up the timer during an outage.
      
-
 
 ## start-extended
 _This command (specifically for rounds that are 1 day or longer in length) is to help tournament staff alert the tournament trainers during the round to communicate. The timer splits in 4 notices: when the round starts, 1/3rd the way through the round, 2/3rd's the way through the round, and at the end of the round. The important tags are the middle notices which explain to trainers that they should have been communicating already, be finished, or they should use the `/dispute` command to settle any issues with the tournament staff. This command also has the optional argument `silph` which will pull the remaining matches in the tournament and list them on the notice embeds posted in the tournament channel._     
 
-### Example Command  
+### Example Command
 ```
 /round-notices start-extended hours:48 role:@extended-rounds channel:#tournament-dec9th silph:8ggg    
 ```    
-
 ### Required Arguments
 * `hours` - The user will enter the number of hours the round will last.    
 * `role` - The user will select the role that the bot will tag during the notices sent during the round.     
@@ -58,8 +55,7 @@ _This command (specifically for rounds that are 1 day or longer in length) is to
 ### Optional Arguments
 * `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
       
-      
-        
+
 ## start-live
 _This command (specifically for rounds that are 1 hour or less in length) is to help tournament staff alert the tournament trainers during the round to communicate. The timer splits in 4 notices: when the round starts, 1/3rd the way through the round, 2/3rd's the way through the round, and at the end of the round. The important tags are the middle notices which explain to trainers that they should have been communicating already, be finished, or they should use the `/dispute` command to settle any issues with the tournament staff. This command also has the optional argument `silph` which will pull the remaining matches in the tournament and list them on the notice embeds posted in the tournament channel._     
 
@@ -67,7 +63,6 @@ _This command (specifically for rounds that are 1 hour or less in length) is to 
 ```
 /round-notices start-live minutes:45 role:@live-rounds channel:#tournament-dec9th silph:8ggg    
 ```    
-
 ### Required Arguments
 * `minutes` - The user will enter the number of minutes the round will last.    
 * `role` - The user will select the role that the bot will tag during the notices sent during the round.     
