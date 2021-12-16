@@ -36,6 +36,19 @@ _This command will generate a random fact regarding the selected subject. This i
 
 # /pvpoke
 ## rank-list
+_This command will give a brief glance at what the www.pvpoke.com rankings page does for the selected 5 ranks in a meta. This will show the Pokemon in the rank and its typing, its suggested moveset and the moves typing, its key wins, and its key losses which also include the rating (how much it wins or loses)._
+
+**Example Command:**
+```  
+/pvpoke rank-list meta:great ranks:1to5
+```
+**Required Arguments:**     
+* `meta` - Select the meta you would like to see the ranking for.     
+* `ranks` - Select the ranks (in 5's) you'd like to view the results of. 
+
+**Command in Action:**     
+![](https://media.discordapp.net/attachments/888306004809355274/921136390106927124/unknown.png?width=506&height=603)
+
 ## rank-search
 
 # /round-notices
