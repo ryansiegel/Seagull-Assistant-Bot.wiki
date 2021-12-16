@@ -39,12 +39,12 @@ _This command will generate a random fact regarding the selected subject. This i
 ## rank-search
 
 # /round-notices
-## end-timer _[NOT LIVE]_
+## end-early
 _This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer._  
 
 **Example Command:**
 ```  
-/round-notices end-timer timerid:5N0GD
+/round-notices end-early timerid:5N0GD
 ```
 **Required Arguments:**     
 * `timerid` - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
