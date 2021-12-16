@@ -11,7 +11,7 @@ Upon joining the bot to the server, it is highly suggested to set the Tournament
 \set tourny-staff role:@tournament-staff-role
 ```
 
-
+The role you are selecting is the one that you'd like the tournament staff to get alerts on for things like a round timer ending, the advance command being user, and more.
 ## Set Other Items _[Optional]_
 
 ## Turn On Reminders _[Optional]_
