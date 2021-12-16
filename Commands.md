@@ -49,7 +49,7 @@ _This command will give a brief glance at what the www.pvpoke.com rankings page 
 **Command in Action:**     
 ![](https://media.discordapp.net/attachments/888306004809355274/921136390106927124/unknown.png?width=506&height=603)
 
-## rank-search
+## rank-search _[NOT LIVE]_
 
 # /round-notices
 ## end-early
