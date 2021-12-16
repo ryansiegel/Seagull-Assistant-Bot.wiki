@@ -6,6 +6,9 @@ _This command is used when a the last match in a round is completed, the trainer
 /advance round
 ```   
 
+**Command in Action:** 
+![](https://media.discordapp.net/attachments/888306004809355274/921163918284578847/unknown.png)
+
 
 # /close-dispute
 _This command is used when an admin of the server or a tournament staff member wants to close out a finished `/dispute` channel._     
@@ -14,8 +17,6 @@ _This command is used when an admin of the server or a tournament staff member w
 ```
 /close-dispute
 ```   
-
-**Command in Action:** 
 
 
 # /dispute
