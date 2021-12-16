@@ -6,7 +6,7 @@ _This command is used when a the last match in a round is completed, the trainer
 /advance round
 ```   
 
-**Command in Action:** 
+**Command in Action:**      
 ![](https://media.discordapp.net/attachments/888306004809355274/921163918284578847/unknown.png)
 
 
