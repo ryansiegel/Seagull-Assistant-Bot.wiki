@@ -5,6 +5,10 @@ Go to www.seagullsbot.com and add the bot to your Discord server. All permission
 For all updates on the bot, bot testing, and direct communication with Seagull, head to www.seagullsperch.com. This will take you to the Discord server that houses the bot.
 
 ## Set Tournament Staff Role
+Upon joining the bot to the server, it is highly suggested to set the Tournament Staff role in the bot right away. This role is used in a lot of the bots commands. Inside the admin channel (if you are using the default admin channel, it will be named `#seagulls-assistant-admin`) type the following command:
+```
+\set tourny-staff role:@tournament-staff-role
+```
 
 ## Set Other Items _[Optional]_
 
