@@ -1,4 +1,11 @@
 # /advance-round
+_This command is used when a the last match in a round is completed, the trainer will run this command and it will tag the tournament staff to advance the round when possible._   
+
+**Example Command:**     
+```
+/advance round
+```   
+
 
 # /close-dispute
 _This command is used when an admin of the server or a tournament staff member wants to close out a finished `/dispute` channel._     
@@ -8,6 +15,7 @@ _This command is used when an admin of the server or a tournament staff member w
 /close-dispute
 ```   
 
+**Command in Action:** 
 
 
 # /dispute
