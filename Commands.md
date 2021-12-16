@@ -1,3 +1,5 @@
+# /advance-round
+
 # /close-dispute
 _This command is used when an admin of the server or a tournament staff member wants to close out a finished `/dispute` channel._     
 
@@ -21,6 +23,9 @@ _This command is used when a trainer in a tournament has a dispute in regards to
 **Command in Action:**     
 ![](https://media.discordapp.net/attachments/888306004809355274/919007763793846302/unknown.png?width=697&height=603)
 
+
+# /ditto-disguises
+
 # /facts
 _This command will generate a random fact regarding the selected subject. This is mainly used by Seagull to verify the bot is responding to slash commands sent to the bots server and also replying back from the command sent._
 
@@ -33,6 +38,10 @@ _This command will generate a random fact regarding the selected subject. This i
 
 **Command in Action:**     
 ![](https://media.discordapp.net/attachments/888306004809355274/919309122451669042/unknown.png)
+
+# /friends
+
+# /nest-pool
 
 # /pvpoke
 ## rank-list
@@ -50,6 +59,8 @@ _This command will give a brief glance at what the www.pvpoke.com rankings page 
 ![](https://media.discordapp.net/attachments/888306004809355274/921136390106927124/unknown.png?width=506&height=603)
 
 ## rank-search _[NOT LIVE]_
+
+# /report-nest
 
 # /round-notices
 ## end-early
