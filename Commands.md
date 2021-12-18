@@ -75,12 +75,12 @@ _This command will give a brief glance at what the www.pvpoke.com rankings page 
 # /report-nest
 
 # /round-notices
-## end-early
+## end-timer
 _This command will end a round notice timer early. Upon running this command a end of round message will be posted like normal and kill the current timer._  
 
 **Example Command:**
 ```  
-/round-notices end-early timerid:5N0GD
+/round-notices end-timer timerid:5N0GD
 ```
 **Required Arguments:**     
 * `timerid` - The user will enter the Round Notices ID located at the bottom of the round notices messages that was being sent in the tournament channel if they need to end a round timer early.     
@@ -183,6 +183,7 @@ _This command is used by a tournament staff member to announce a check in code f
 **Command in Action:**      
 ![](https://media.discordapp.net/attachments/888306004809355274/919052454484656158/unknown.png)
 
+## announce-tourny _[NOT LIVE]_
 
 ## staff-dispute
 _This command is used by a tournament staff member on behalf of a trainer in a tournament that has a dispute in regards to a battle in a match. The tournament staff member will submit the command and add both players in the match in arguments `trainer1` & `trainer2`. After doing this it will open up a private channel with the two trainers and the tournament staff to discuss the outcome of the dispute. Once finished an admin of the server or a tournament staff member will need to do the `/close-dispute` command to close out the channel._   
