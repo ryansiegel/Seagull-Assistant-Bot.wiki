@@ -147,8 +147,22 @@ _This command (specifically for rounds that are 1 hour or less in length) is to 
 * `silph` - The user will enter the Silph 4 character code that identifies the tournament. You can find this on the tournament url.     
 
 # /set
+## admin-channel
+## friend-channel
+## leaderboard-channel
+## tourny-staff
+## verify channel
 
 # /toggle
+## friend-alerts
+### on
+### off
+## leaderboard-refresh
+### on
+### off
+## verify-alerts
+### on
+### off
 
 # /tournament-items
 ## announce-checkin
