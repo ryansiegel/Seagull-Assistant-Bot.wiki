@@ -49,6 +49,9 @@ _This command will generate a random fact regarding the selected subject. This i
 ![](https://media.discordapp.net/attachments/888306004809355274/919309122451669042/unknown.png)
 
 # /friends
+## add-profile
+## search
+## search-random
 
 # /nest-pool
 
