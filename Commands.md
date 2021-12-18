@@ -98,7 +98,7 @@ _This command is for a tournament staff to extend a round notice timer if the ro
 ![](https://media.discordapp.net/attachments/888306004809355274/921269549498794014/unknown.png)
 
 
-## restart-timer _[NOT LIVE]_
+## restart-timer
 _This command is mainly for Seagull. This will restart a round notice timer if a bot outage / restart occurs and will start the timer at its correct time._     
 
 **Example Command:**
